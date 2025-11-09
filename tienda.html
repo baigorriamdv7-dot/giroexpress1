@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda - Giro Express</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f9fcff;
+      color: #1f3b5c;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #d0e4f7;
+      padding: 1.5rem;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 2rem;
+      color: #0f2c4d;
+    }
+
+    .productos {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2rem;
+      padding: 2rem;
+    }
+
+    .producto {
+      background-color: #ffffff;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      padding: 1rem;
+      max-width: 300px;
+      text-align: center;
+    }
+
+    .producto img {
+      max-width: 100%;
+      border-radius: 6px;
+      margin-bottom: 1rem;
+    }
+
+    .producto h2 {
+      font-size: 1.2rem;
+      margin: 0.5rem 0;
+    }
+
+    .producto p {
+      font-size: 0.95rem;
+      margin-bottom: 1rem;
+    }
+
+    .precio {
+      font-weight: bold;
+      color: #2a4d7b;
+      margin-bottom: 1rem;
+    }
+
+    .btn-comprar {
+      background-color: #2a4d7b;
+      color: white;
+      text-decoration: none;
+      padding: 0.6rem 1.2rem;
+      border-radius: 6px;
+      font-weight: bold;
+      display: inline-block;
+    }
+
+    .btn-comprar:hover {
+      background-color: #3b6aa0;
+    }
+
+    .medios-pago {
+      background-color: #ffffff;
+      margin: 2rem auto;
+      padding: 1.5rem;
+      max-width: 600px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .medios-pago h3 {
+      margin-bottom: 1rem;
+      color: #0f2c4d;
+    }
+
+    .iconos-pago {
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+      margin-top: 1rem;
+    }
+
+    .iconos-pago img {
+      width: 60px;
+      height: auto;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: #d0e4f7;
+      font-size: 0.9rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Tienda Giro Express</h1>
+  </header>
+
+  <section class="productos">
+    <div class="producto">
+      <img src="Un abridor eléctrico.png" alt="Abrefrascos Giro Express">
+      <h2>Giro Express</h2>
+      <p>Abrefrascos automático para tapas difíciles. Ideal para personas con movilidad reducida.</p>
+      <div class="precio">$35.000</div>
+      <a href="#" class="btn-comprar">Comprar</a>
+    </div>
+  </section>
+
+  <section class="medios-pago">
+    <h3>Medios de pago disponibles</h3>
+    <p>Podés abonar con tarjeta de crédito, débito, transferencia bancaria o billeteras virtuales.</p>
+    <div class="iconos-pago">
+      <img src="visa.png" alt="Visa">
+      <img src="mastercard.png" alt="Mastercard">
+      <img src="mercadopago.png" alt="Mercado Pago">
+      <img src="transferencia.png" alt="Transferencia Bancaria">
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Giro Express. Simulación de tienda para demostración.</p>
+  </footer>
+</body>
+</html>
